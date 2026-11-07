@@ -26,12 +26,12 @@ export async function generateMetadata({ params }) {
 
   if (!news || Object.keys(news).length === 0) {
     return {
-      title: "সংবাদ পাওয়া যায়নি | যুবতারা নিউজ",
+      title: "সংবাদ পাওয়া যায়নি | RPCNews",
     };
   }
 
   const newsTitle = news?.meta_title || news?.name || news?.title;
-  const title = `${newsTitle} | যুবতারা নিউজ`;
+  const title = `${newsTitle} | RPCNews`;
   const plainDescription = (
     news.meta_description ||
     news.summary ||
@@ -53,7 +53,7 @@ export async function generateMetadata({ params }) {
     keywords: [
       categoryName,
       "বাংলাদেশ সংবাদ",
-      "যুবতারা নিউজ",
+      "RPCNews",
       "Jubotara News",
       "সর্বশেষ খবর",
       ...newsTitle.split(" "),
@@ -65,7 +65,7 @@ export async function generateMetadata({ params }) {
       title,
       description: plainDescription,
       url: postUrl,
-      siteName: "যুবতারা নিউজ",
+      siteName: "RPCNews",
       images: imageUrl
         ? [
             {
@@ -144,7 +144,7 @@ export default async function NewsDetailPage({ params }) {
     ],
     publisher: {
       "@type": "Organization",
-      name: "যুবতারা নিউজ",
+      name: "RPCNews",
       logo: {
         "@type": "ImageObject",
         url: `${FRONT_END_URL}/logo.png`,

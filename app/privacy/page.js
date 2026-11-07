@@ -2,8 +2,8 @@ import Container from '@/components/common/Container';
 import { getSinglePage } from '@/lib/fetchData';
 
 export const metadata = {
-    title: 'গোপনীয়তা নীতি | যুবতারা নিউজ',
-    description: 'যুবতারা নিউজ এর গোপনীয়তা নীতি',
+    title: 'গোপনীয়তা নীতি | RPCNews',
+    description: 'RPCNews এর গোপনীয়তা নীতি',
 };
 
 export default async function PrivacyPolicyPage() {

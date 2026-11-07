@@ -33,7 +33,7 @@ export async function GET() {
     <loc>${siteUrl}/news/${news.slug}</loc>
     <news:news>
       <news:publication>
-        <news:name>যুবতারা নিউজ</news:name>
+        <news:name>RPCNews</news:name>
         <news:language>bn</news:language>
       </news:publication>
       <news:publication_date>${new Date(news.created_at || news.publishedAt).toISOString()}</news:publication_date>

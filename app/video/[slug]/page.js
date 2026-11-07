@@ -14,7 +14,7 @@ export async function generateMetadata({ params }) {
     }
 
     return {
-        title: `${video.name} | ভিডিও নিউজ | যুবতারা নিউজ`,
+        title: `${video.name} | ভিডিও নিউজ | RPCNews`,
         description: video.meta_description || video.name,
     };
 }

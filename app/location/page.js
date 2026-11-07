@@ -33,8 +33,8 @@ export async function generateMetadata({ searchParams }) {
     }
 
     return {
-        title: `${locationName} এর খবর | যুবতারা নিউজ`,
-        description: `${locationName} এর সর্বশেষ সংবাদ, ব্রেকিং নিউজ এবং বিশেষ প্রতিবেদন দেখুন যুবতারা নিউজে।`,
+        title: `${locationName} এর খবর | RPCNews`,
+        description: `${locationName} এর সর্বশেষ সংবাদ, ব্রেকিং নিউজ এবং বিশেষ প্রতিবেদন দেখুন RPCNewsে।`,
         metadataBase: new URL(FRONT_END_URL),
     };
 }

@@ -15,8 +15,8 @@ const toBanglaNumber = (value) =>
 export async function generateMetadata({ searchParams }) {
     const sParams = await searchParams;
     const query = sParams.q || '';
-    const title = `অনুসন্ধান: ${query} | যুবতারা নিউজ`;
-    const description = `যুবতারা নিউজে "${query}" অনুসন্ধান করুন। ব্রেকিং নিউজ এবং সর্বশেষ সংবাদ।`;
+    const title = `অনুসন্ধান: ${query} | RPCNews`;
+    const description = `RPCNewsে "${query}" অনুসন্ধান করুন। ব্রেকিং নিউজ এবং সর্বশেষ সংবাদ।`;
 
     return {
         title,
@@ -26,7 +26,7 @@ export async function generateMetadata({ searchParams }) {
             title,
             description,
             url: `${FRONT_END_URL}/search?q=${query}`,
-            siteName: 'যুবতারা নিউজ',
+            siteName: 'RPCNews',
             locale: 'bn_BD',
             type: 'website',
         },

@@ -2,8 +2,8 @@ import Container from '@/components/common/Container';
 import { getTeamMembers } from '@/lib/fetchData';
 
 export const metadata = {
-    title: 'আমাদের টিম | যুবতারা নিউজ',
-    description: 'যুবতারা নিউজ পরিবারের সদস্যবৃন্দ',
+    title: 'আমাদের টিম | RPCNews',
+    description: 'RPCNews পরিবারের সদস্যবৃন্দ',
 };
 
 function MemberCard({ member, size = 'normal' }) {

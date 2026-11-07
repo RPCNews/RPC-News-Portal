@@ -5,7 +5,7 @@ import { getYoutubeThumbnail } from '@/utils/youtube';
 import Link from 'next/link';
 
 export const metadata = {
-    title: 'ভিডিও নিউজ | যুবতারা নিউজ',
+    title: 'ভিডিও নিউজ | RPCNews',
     description: 'দেশের সর্বশেষ ভিডিও সংবাদ ও প্রতিবেদন',
 };
 

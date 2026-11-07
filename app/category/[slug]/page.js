@@ -57,8 +57,8 @@ export async function generateMetadata({ params }) {
   ]);
 
   const categoryName = resolveCategoryName(decodedSlug, category, menus);
-  const title = `${categoryName} | যুবতারা নিউজ`;
-  const description = `${categoryName} বিভাগের সর্বশেষ সংবাদ, ব্রেকিং নিউজ এবং বিশেষ প্রতিবেদন দেখুন যুবতারা নিউজে।`;
+  const title = `${categoryName} | RPCNews`;
+  const description = `${categoryName} বিভাগের সর্বশেষ সংবাদ, ব্রেকিং নিউজ এবং বিশেষ প্রতিবেদন দেখুন RPCNewsে।`;
   const pageUrl = `${FRONT_END_URL}/category/${encodeURIComponent(decodedSlug)}`;
 
   return {
@@ -72,7 +72,7 @@ export async function generateMetadata({ params }) {
       title,
       description,
       url: pageUrl,
-      siteName: "যুবতারা নিউজ",
+      siteName: "RPCNews",
       locale: "bn_BD",
       type: "website",
     },

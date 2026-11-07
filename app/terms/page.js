@@ -2,8 +2,8 @@ import Container from '@/components/common/Container';
 import { getSinglePage } from '@/lib/fetchData';
 
 export const metadata = {
-    title: 'ব্যবহারের শর্তাবলী | যুবতারা নিউজ',
-    description: 'যুবতারা নিউজ এর ব্যবহারের শর্তাবলী',
+    title: 'ব্যবহারের শর্তাবলী | RPCNews',
+    description: 'RPCNews এর ব্যবহারের শর্তাবলী',
 };
 
 export default async function TermsOfUsePage() {
