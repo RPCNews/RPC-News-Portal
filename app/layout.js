@@ -23,8 +23,8 @@ const siteThemeMap = {
     secondary: "#1b5e20",
   },
   default: {
-    primary: "#0f172a",
-    secondary: "#1d4ed8",
+    primary: "#2e7d32",
+    secondary: "#1b5e20",
   },
 };
 
