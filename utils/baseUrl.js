@@ -21,7 +21,7 @@ const normalizeUrl = (value = "", fallbackProtocol = "https") => {
   return `${fallbackProtocol}://${trimmed}`;
 };
 
-const DEFAULT_API_BASE_URL = "https://api.jubotaranews.com";
+const DEFAULT_API_BASE_URL = "https://api.rpcnews.com";
 
 export const BASE_URL = normalizeUrl(
   process.env.NEXT_PUBLIC_API_BASE_URL ||
